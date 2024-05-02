@@ -128,3 +128,175 @@
 .socialmedia a {
     color: rgba(255, 255, 255, 0.6);
 }
+
+
+
+
+
+
+
+.projectBag{
+    width: 70px;
+    height: 70px;
+    background-color: gray;
+    border-radius: 50%;
+    background-color: #b1b493;
+}
+
+.bag {
+    color: white;
+    font-size: 40px;
+    position: relative;
+    display: block;
+    text-align: center;
+}
+
+
+.projectCount{
+    margin-left: 15px;
+    margin-top: -45px;
+}
+
+.projectCount p{
+    font-size: 30px;
+    display: block;
+    font-weight: 800;
+}
+
+.projectCount h3{    
+    color: #b1b493;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: -19px;
+
+}
+
+
+
+
+
+
+
+
+.clientBag{    
+    width: 70px;
+    height: 70px;
+    background-color: gray;
+    border-radius: 50%;
+    background-color: #b1b493;
+}
+
+
+.clientIcon{
+    color: white;
+    font-size: 40px;
+    position: relative;
+    display: block;
+    text-align: center;
+}
+
+.clientCount{
+    margin-left: 15px;
+    margin-top: 0px;
+}
+
+.clientCount p{
+    font-size: 30px;
+    display: block;
+    font-weight: 800;
+
+}
+.clientCount h3{    
+    color: #b1b493;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: -19px;
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.coffeBag{    
+    width: 70px;
+    height: 70px;
+    background-color: gray;
+    border-radius: 50%;
+    background-color: #b1b493;
+}
+
+
+.coffeeIcon{
+    color: white;
+    font-size: 40px;
+    position: relative;
+    display: block;
+    text-align: center;
+}
+
+.coffeCount{
+    margin-left: 15px;
+    margin-top: 0px;
+}
+
+.coffeCount p{
+    font-size: 30px;
+    display: block;
+    font-weight: 800;
+
+}
+.coffeCount h3{    
+    color: #b1b493;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: -19px;
+}
+
+
+
+
+
+.yearBag{    
+    width: 70px;
+    height: 70px;
+    background-color: gray;
+    border-radius: 50%;
+    background-color: #b1b493;
+}
+
+
+.cleanderIcon{
+    color: white;
+    font-size: 40px;
+    position: relative;
+    display: block;
+    text-align: center;
+}
+
+.yearCount{
+    margin-left: 15px;
+    margin-top: 0px;
+}
+
+.yearCount p{
+    font-size: 30px;
+    display: block;
+    font-weight: 800;
+
+}
+.yearCount h3{    
+    color: #b1b493;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: -19px;
+}
