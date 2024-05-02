@@ -43,7 +43,7 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="col-md-3" > 
+          <div className="col-md-3 col-sm-12 " > 
             <div className="question">
             <h3 className="text-light shadow-lg pb-4"  >Have a Question</h3>
             <span className="bookIcon" >
@@ -56,13 +56,13 @@ const Footer = () => {
 
             </div>
             <div className="email d-flex ">
-              <span><MdOutlineMailOutline /></span>
-              <p className=" " style={{fontSize:"medium"}} >ishanranacse@gmail.com</p>
+              {/* <span><MdOutlineMailOutline /></span> */}
+              {/* <p className=" " style={{fontSize:"medium"}} >ishanranacse@gmail.com</p> */}
             </div>
             <div className="socialmedia">
               <span> <Link to={""} ><FaTwitter/></Link> </span>
-              <Link className=" mx-3" to={""} ><FaFacebookF/></Link>
-              <Link className=" mx-3" to={""} ><FaInstagramSquare/></Link>
+              <Link className=" mx-1" to={""} ><FaFacebookF/></Link>
+              <Link className=" mx-1" to={""} ><FaInstagramSquare/></Link>
             </div>
             </div>
           </div>

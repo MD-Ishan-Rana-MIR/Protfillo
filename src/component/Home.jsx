@@ -7,7 +7,7 @@ const Home = () => {
   return (
     <div className="projectComplete bg-danger-subtle pt-5 pb-5 " >
       <div className="projectData container " >
-          <div className=" d-flex ">
+          <div className=" projectList d-flex ">
             <ProjectComplete/>
             <ClientCount/>
             <CoffeeCount/>

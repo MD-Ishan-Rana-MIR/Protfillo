@@ -300,3 +300,124 @@
     font-weight: 600;
     margin-top: -19px;
 }
+
+
+
+
+@media (max-width:570px){
+    .projectList{
+        display: flex;
+        flex-direction: column;
+        display: block;
+    }
+
+}
+
+@media (max-width:768px){
+    .projectList{
+        display: flex;
+        flex-direction: column;
+        display: block;
+    }
+
+}
+
+.hero{
+    background-color: #f1ecec;
+}
+
+.img{
+    height: 600px;
+    width: 400px;
+    opacity: 40px;
+}
+
+.myIntro {
+    color: #b1b493;
+    font-weight: 900;
+    font-size: large;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.aboutMe{
+    color: black;
+    padding-bottom: 40px;
+}
+
+.des{
+    color: #999999;
+    font-size: medium;
+    padding-bottom: 20px;
+}
+
+.personalData p {
+    font-weight: 600;
+    font-size: large;
+}
+
+.personalData span {
+    color: #b1b493;
+    margin-left: 40px;
+}
+p .name {
+    margin-left: 110px;
+}
+
+p .dateOfBirth {
+    margin-left: 57px;
+}
+
+
+p .address {
+    margin-left: 94px;
+}
+
+
+p .zipcode {
+    margin-left: 94px;
+}
+
+p .userEmail {
+    margin-left: 122px;
+}
+
+p .userNumber {
+    margin-left: 110px;
+}
+
+.musickIcon {
+    width: 60px;
+    height: 60px;
+    background-color: #b1b493;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.musickIcon span {
+    position: relative;
+    font-size: 30px;
+    margin-left: 15px;
+    display: block;
+    padding-top: 5px;
+}
+
+@media (max-width:768px){
+    .responsive {
+        padding-top: 30px;
+    }
+}
+
+@media (max-width:992px){
+    .responsive {
+        padding-top: 30px;
+    }
+}
+
+@media (max-width:992px){
+    .responsive {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
