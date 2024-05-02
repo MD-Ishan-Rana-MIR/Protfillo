@@ -433,3 +433,41 @@ p .userNumber {
 .month{
     margin-left: 150px;
 }
+
+
+.service{
+    background-color: #fffcfc;
+}
+
+.webIcon{
+    width: 100px;
+    height: 100px;
+    background-color:#b1b493 ;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 70px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.iconbox{
+    position: relative;
+    font-size: 40px;
+    color: white;
+    margin-left: 30px;
+    padding-top: 15px;
+}
+
+.webIcon:hover .iconbox{
+    margin-left: 10px;
+    color: #b6e48b;
+    transition: all 0.110s ease-in-out ;
+}
+
+.webbox{
+    width: 300px;
+    height: 250px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
