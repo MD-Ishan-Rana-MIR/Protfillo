@@ -73,3 +73,58 @@
     }
 
 }
+
+
+.footerNav{
+    list-style-type: none;
+    font-size: large;
+}
+
+.footerNav li a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.6);
+    padding-bottom: 5px;
+    display: block;
+}
+
+.bookIcon {
+    color: whitesmoke;
+    font-size: 30px;
+    margin-top: -6px;
+    display: block;
+
+}
+
+.userData{
+    position: relative;
+    margin-left: 45px;
+    margin-top: -39px;
+    font-size: medium;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.number{
+    color: rgba(255, 255, 255, 0.6);
+
+}
+.number p{
+    margin-left: 30px;
+    display: block;
+}
+
+.email{
+    color: rgba(255, 255, 255, 0.6);
+
+}
+.email p{
+    margin-left: 30px;
+    display: block;
+}
+
+.socialmedia{
+    display: block;
+    font-size: 30px;
+}
+.socialmedia a {
+    color: rgba(255, 255, 255, 0.6);
+}
