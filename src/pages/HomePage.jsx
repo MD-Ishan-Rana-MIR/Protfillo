@@ -2,6 +2,7 @@ import React from 'react'
 import Layout from '../component/layout/Layout'
 import Home from '../component/Home'
 import About from '../component/About'
+import Skill from '../component/Skill'
 
 const HomePage = () => {
   return (
@@ -9,6 +10,7 @@ const HomePage = () => {
         <Layout>
           <Home/>
           <About/>
+          <Skill/>
         </Layout>
     </div>
   )

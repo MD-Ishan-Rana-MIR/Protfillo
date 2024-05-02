@@ -421,3 +421,15 @@ p .userNumber {
     }
 }
 
+.skill{
+    background-color: #f8f9fa !important;
+}
+
+.cssProgress{
+    display: block;
+    margin-left: 80px;
+}
+
+.month{
+    margin-left: 150px;
+}
