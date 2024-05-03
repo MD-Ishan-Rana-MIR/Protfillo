@@ -9,20 +9,20 @@ const About = () => {
             <div className=" pt-5 pb-5 container " >
                 <div className="row responsive">
                     <div className="col-md-6">
-                        <img className="img fadeInRightBig "   src = {img1} alt="..." />
+                        <img className="img fadeInRightBig animated fadeInLeft "   src = {img1} alt="..." />
                     </div>
                     <div className="col-md-6">
                         <div className="information mt-5 ">
-                            <p className="myIntro" >My Intro</p>
+                            <p className="myIntro animated fadeInRight " >My Intro</p>
                             <div className="about">
                                 <h2 className="aboutMe" style={{fontWeight:"800"}} >About Me</h2>
-                                <p className="des" >
+                                <p className="des animated fadeInLeft " >
                                     A small river named Duden flows by their place and supplies
                                     it with the necessary regelialia. It is a paradisematic
                                     country, in which roasted parts of sentences fly into your mouth.
                                 </p>
                             </div>
-                            <div className="personalData">
+                            <div className="personalData  animated fadeInLeft">
                                 <p> Name : <span className="name"  >Ishan Rana</span> </p>
                                 <p> Date of birth:  <span className="dateOfBirth" >Apirl 04,2004 </span> </p>
                                 <p> Address:  <span className="address" > Birol, Dinajpur, Bangladesh </span> </p>

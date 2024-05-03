@@ -1,6 +1,9 @@
 import { BrowserRouter,Route, Routes } from "react-router-dom"
 import HomePage from "./pages/HomePage"
 import AboutPage from "./pages/AboutPage"
+import ProjectPage from "./pages/ProjectPage"
+import SkillPage from './pages/SkillPage';
+import ServicePage from "./pages/ServicePage";
 
 const App = () => {
   return (
@@ -9,6 +12,9 @@ const App = () => {
         <Routes>
             <Route path="/" element = { <HomePage/> } />
             <Route path="/about" element = {<AboutPage/>} />
+            <Route path="/project" element = { <ProjectPage/> } />
+            <Route path="/skill" element = { <SkillPage/> } />
+            <Route path="/service" element = { <ServicePage/> } />
         </Routes>
         </BrowserRouter>
     </div>

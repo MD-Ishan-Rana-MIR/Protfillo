@@ -13,13 +13,13 @@ const Skill = () => {
         <div className='skill p-5 ' >
             <div className=' container' >
                 <div className="text text-center text  ">
-                    <p className='text-warning-emphasis fs-4 fw-medium pb-4 '  >Skills</p>
-                    <h1 className=' fs-1 fw-bold pb-3' >My Skills</h1>
-                    <h6 className='text-warning fs-4 pb-4' >Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
+                    <p className='text-warning-emphasis fs-4 fw-medium pb-4 animated fadeInLeft '  >Skills</p>
+                    <h1 className=' fs-1 fw-bold pb-3 animated fadeInRight ' >My Skills</h1>
+                    <h6 className='text-warning fs-4 pb-4 animated fadeInLeft ' >Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
                 </div>
                 <div className="skillList mt-5 ">
                     <div className="row">
-                        <div className="col-md-6 col-xl-4 col-sm-12 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInLeft ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
@@ -40,7 +40,7 @@ const Skill = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInRight ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
@@ -61,7 +61,7 @@ const Skill = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInLeft ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
@@ -82,7 +82,7 @@ const Skill = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInLeft ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
@@ -103,7 +103,7 @@ const Skill = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInRight ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
@@ -124,7 +124,7 @@ const Skill = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 ">
+                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInRight ">
                             <div className="css">
                                 <div className=' card rounded-5' >
                                     <div className=' card-body' >
