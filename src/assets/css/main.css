@@ -489,3 +489,64 @@ p .userNumber {
     text-align: center;
     margin-left: 55px;
 }
+
+.review{
+    background: #b1b493 !important;
+
+}
+.review1{
+    background-color: white;
+    width: 90% !important;
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.personText p{
+    margin-right: 30px;
+    display: block;
+    font-size: 18px;
+    font-weight:600;
+}
+
+.personText span{
+    margin-right: 10px;
+    display: block;
+    font-size: 18px;
+    font-weight:600;
+}
+
+.inputList{
+    background-color: #f8f9fa ;
+}
+
+
+.addressBox{
+    width: 60px;
+    height: 60px;
+    background-color: #b1b493;
+    border-radius: 50%;
+    position: absolute;
+}
+.addIcon{
+    padding-top: 13px;
+    color: white;
+    margin-left: 18px;
+    font-size: 20px;
+}
+
+
+.phoneBox{
+    width: 60px;
+    height: 60px;
+    background-color: #b1b493;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.phoneText{
+    margin-left: 80px;
+}
+.phoneBox{
+    margin-top: 14px;
+}

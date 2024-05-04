@@ -6,7 +6,7 @@ import { RxCross2 } from "react-icons/rx";
 const Header = () => {
   const [isToggle,setIsToggle] = useState(false);
   return (
-    <div className='header  bg-success  ' >
+    <div className='header  bg-success sticky-lg-top ' >
       <div className='menubar container ' >
         <div className="logo">
           <img className='logo' width={"40%"} src= {logo} alt='' />

@@ -4,6 +4,7 @@ import AboutPage from "./pages/AboutPage"
 import ProjectPage from "./pages/ProjectPage"
 import SkillPage from './pages/SkillPage';
 import ServicePage from "./pages/ServicePage";
+import ContackPage from "./pages/ContackPage";
 
 const App = () => {
   return (
@@ -15,6 +16,7 @@ const App = () => {
             <Route path="/project" element = { <ProjectPage/> } />
             <Route path="/skill" element = { <SkillPage/> } />
             <Route path="/service" element = { <ServicePage/> } />
+            <Route path="/contact" element = { <ContackPage/> } />
         </Routes>
         </BrowserRouter>
     </div>

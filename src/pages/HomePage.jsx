@@ -5,6 +5,7 @@ import Skill from '../component/Skill'
 import Service from '../component/Service'
 import ResponsiveData from '../component/ResponsiveData'
 import Project from "../component/Project";
+import Review from '../component/Review'
 
 const HomePage = () => {
   return (
@@ -16,6 +17,7 @@ const HomePage = () => {
           <Skill/>
           <Service/>
           <Project/>
+          <Review/>
         </Layout>
     </div>
   )
