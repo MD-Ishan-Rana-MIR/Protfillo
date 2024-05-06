@@ -5,6 +5,7 @@ import ProjectPage from "./pages/ProjectPage"
 import SkillPage from './pages/SkillPage';
 import ServicePage from "./pages/ServicePage";
 import ContackPage from "./pages/ContackPage";
+import MyBlogPage from "./pages/MyBlogPage.jsx";
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
             <Route path="/skill" element = { <SkillPage/> } />
             <Route path="/service" element = { <ServicePage/> } />
             <Route path="/contact" element = { <ContackPage/> } />
+            <Route path={"/blog"} element={<MyBlogPage/>}/>
         </Routes>
         </BrowserRouter>
     </div>
