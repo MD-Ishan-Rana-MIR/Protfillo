@@ -1,155 +1,51 @@
+import React, { useEffect } from 'react';
+import dataStoreApi from '../apiRequest/dataStoreApi';
 import { CircularProgressbar } from 'react-circular-progressbar';
 import 'react-circular-progressbar/dist/styles.css';
-const Skill = () => {
-    const html = 70
-    const css = 70;
-    const bootstrap = 70
-    const mongoDb = 70
-    const express = 70
-    const nodeJs = 70
-    const react = 70
 
-    return (
-        <div className='skill p-5 ' >
-            <div className=' container' >
-                <div className="text text-center text  ">
-                    <p className='text-warning-emphasis fs-4 fw-medium pb-4 animated fadeInLeft '  >Skills</p>
-                    <h1 className=' fs-1 fw-bold pb-3 animated fadeInRight ' >My Skills</h1>
-                    <h6 className='text-warning fs-4 pb-4 animated fadeInLeft ' >Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
-                </div>
-                <div className="skillList mt-5 ">
-                    <div className="row">
-                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInLeft ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center ' >HTML</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold ' > HTML : {html}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={html} text={`${html}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+const Skill = () => {
+    const {skillData,totalSkillData,setSkillData} = dataStoreApi();
+    useEffect(()=>{
+        (async()=>{
+            await setSkillData();
+        }) ()
+    },[])
+    if(skillData===null){
+        return <h3 className=' text-center text-black p-5 ' >Data lodding</h3>
+    }else{
+        return(
+            <  >
+                <div className="skillSection pb-5 pt-5 ">
+                    <div className="container">
+                        <div className="skillText">
+                            <span className=' d-block text-center text-uppercase fw-bold fs-6 text-black-50 animated fadeInLeft ' >Skills</span>
+                            <h1 className=' text-center fw-bolder mt-3 animated fadeInDown ' >My Skills</h1>
+                            <p className=' d-block text-center fs-6 fw-bold animated fadeInRight mt-3 text-black-50 ' >Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
                         </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInRight ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center ' >CSS</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold ' > CSS : {css}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={css} text={`${css}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
+                        <div className="row">
+                            {
+                                skillData ? 
+                                    skillData.map((item,i)=>{
+                                        return <div key={i} className=' col-md-4 col-6 mb-4 mt-4 ' >
+                                            <div className="card rounded-3 ">
+                                                <div className=" card-body p-5 ">
+                                                    <p className=' fw-bold text-center text-uppercase animated fadeInLeft ' > { item["name"] } </p>
+                                                    <CircularProgressbar  className=' mt-5 animated fadeInRight ' value={item["percentage"]} text={`${item["percentage"]}%`} />
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 animated fadeInLeft ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center ' >Bootstrap</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold ' > Bootstrap : {bootstrap}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={bootstrap} text={`${bootstrap}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInLeft ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center ' >MongoDb</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold ' > MongoDb : {mongoDb}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={mongoDb} text={`${mongoDb}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInRight ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center text-info ' >NodeJs</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold text-warning ' > NodeJS : {nodeJs}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={css} text={`${css}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-xl-4 col-sm-12 mt-5 animated fadeInRight ">
-                            <div className="css">
-                                <div className=' card rounded-5' >
-                                    <div className=' card-body' >
-                                        <p className=' fs-2 fw-bold text-center text-warning ' >ReactJS</p>
-                                        <p className=' cssPercentance text-center fs-4 fw-bold text-danger-emphasis ' > ReactJS : {react}%</p>
-                                        <CircularProgressbar   className=' w-50  cssProgress ' value={react} text={`${react}%`} />
-                                        <div className=" d-flex text-warning-emphasis fw-bold mt-3 pb-3 ">
-                                            <div className='week' >
-                                            <h3 className=' mx-2 text-warning-emphasis' >28%</h3>
-                                            <p className='mx-2 text-secondary-emphasis ' >Last week </p>
-                                            </div>
-                                            <div className="month ">
-                                                <h3  >60%</h3>
-                                                <p className='text-secondary-emphasis' >Last month </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                                    })
+                                : 
+                                <span>
+                                    Data lodding
+                                </span>
+                            }
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    );
+            </>
+        )
+    }
 };
 
 export default Skill;

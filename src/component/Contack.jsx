@@ -34,7 +34,7 @@ const Contack = () => {
             if(res){
                 toast.success("Create successfully");
             }else{
-                toast.error("something went worng")
+                toast.error("Something went worng")
             }
         }
     }
